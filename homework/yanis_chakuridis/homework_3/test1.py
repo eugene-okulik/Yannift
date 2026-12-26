@@ -3,4 +3,6 @@ b = 5
 sum_value = a + b
 difference_value = b - a
 product = a * b
-print(sum_value, difference_value, product)
+print(sum_value)
+print(difference_value)
+print(product)
