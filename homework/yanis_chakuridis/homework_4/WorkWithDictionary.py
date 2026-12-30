@@ -13,7 +13,7 @@ value = my_dict['list'].pop(1)
 my_dict['list'].append(value)
 # Добавление нового элемента в словарь 'dict'
 # Удаление элемента из словаря
-my_dict['dict']['i am a tuple'] = ('NewVALUE',)
+my_dict['dict'][('i am a tuple',)] = 'NewVALUE'
 del my_dict['dict']['5']
 # Добавление нового элемента ко множеству 'set'
 # Удаление элемента из множества
